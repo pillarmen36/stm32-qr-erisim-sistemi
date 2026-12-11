@@ -1,0 +1,44 @@
+{
+    "yetkililer": {
+        "1": {
+            "qr_kod": "KART_001",
+            "ad_soyad": "Yetkili Kullanici 1",
+            "rol": "Yonetici"
+        },
+        "2": {
+            "qr_kod": "KART_002",
+            "ad_soyad": "Yetkili Kullanici 2",
+            "rol": "Ogrenci"
+        }
+    },
+    "giris_kayitlari": {
+        "1": {
+            "tarih_saat": "2026-12-11 03:17:30",
+            "qr_kod": "KART_001",
+            "ad_soyad": "Yetkili Kullanici 1",
+            "durum": "ONAYLANDI",
+            "stm32_yaniti": "TEST_OK"
+        },
+        "2": {
+            "tarih_saat": "2026-12-11 03:34:03",
+            "qr_kod": "KART_001",
+            "ad_soyad": "Yetkili Kullanici 1",
+            "durum": "ONAYLANDI",
+            "stm32_yaniti": "ERISIM_ONAYLANDI"
+        },
+        "3": {
+            "tarih_saat": "2026-12-11 03:34:07",
+            "qr_kod": "KART_001",
+            "ad_soyad": "Yetkili Kullanici 1",
+            "durum": "ONAYLANDI",
+            "stm32_yaniti": "ERISIM_ONAYLANDI"
+        },
+        "4": {
+            "tarih_saat": "2026-12-11 03:34:17",
+            "qr_kod": "KART_999",
+            "ad_soyad": "Bilinmiyor",
+            "durum": "REDDEDILDI",
+            "stm32_yaniti": "ERISIM_REDDEDILDI"
+        }
+    }
+}
